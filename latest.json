@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "versionCode": 5,
-  "publishedAt": "2026-12-15T21:13:48Z",
-  "notes": "Englische Männerstimme für Countdown (3-2-1-Go!), Wiederholungszähler und Workout-Abschluss.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.0.4/100-Push-Ups-v1.0.4.apk"
+  "version": "1.0.5",
+  "versionCode": 6,
+  "publishedAt": "2026-12-15T21:40:42Z",
+  "notes": "Boden- & Lageerkennung: Startet erst, wenn das Handy flach & ruhig auf dem Boden liegt UND dein Gesicht erkannt hat; pausiert automatisches Zählen beim Aufheben.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.0.5/100-Push-Ups-v1.0.5.apk"
 }
