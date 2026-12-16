@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "versionCode": 8,
-  "publishedAt": "2026-12-16T23:40:02Z",
-  "notes": "Blue Liquid Glass Design (App & Widget), Erkennung auch beim Nach-vorne-Schauen (Selfie-Segmentierung + Lichtsensor), neuer Statistik-Kalender, hervorgehobener Rekord mit Live- & Abschluss-Feier, automatische Plan-Anpassung im 5. Max-Satz & Komplett-Reset in den Einstellungen.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.2.0/100-Push-Ups-v1.2.0.apk"
+  "version": "1.2.1",
+  "versionCode": 9,
+  "publishedAt": "2026-12-16T23:53:34Z",
+  "notes": "Blue Liquid Glass Design (App & Widget), 4-fach-Erkennung für jede Kopfhaltung inkl. Schatten- & Dunkelraum-Stabilisierung, neuer Statistik-Kalender, New-Record-Feier, Satz-5 Auto-Anpassung, Komplett-Reset & ~42 % kleinere APK.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.2.1/100-Push-Ups-v1.2.1.apk"
 }
