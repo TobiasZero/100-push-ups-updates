@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "versionCode": 7,
-  "publishedAt": "2026-12-16T20:44:35Z",
-  "notes": "Neu in v1.1.0: Kalibriermodus (Max-Test) + automatischer 100-Tage-Trainingsplan bis 100 Push-Ups am Stück mit 5-Satz-Progression, Ruhetagen, 14-Tage-Max-Tests, automatischem Satz-zu-Pause-Wechsel & Pausen-Countdown.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.1.0/100-Push-Ups-v1.1.0.apk"
+  "version": "1.2.0",
+  "versionCode": 8,
+  "publishedAt": "2026-12-16T23:40:02Z",
+  "notes": "Blue Liquid Glass Design (App & Widget), Erkennung auch beim Nach-vorne-Schauen (Selfie-Segmentierung + Lichtsensor), neuer Statistik-Kalender, hervorgehobener Rekord mit Live- & Abschluss-Feier, automatische Plan-Anpassung im 5. Max-Satz & Komplett-Reset in den Einstellungen.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.2.0/100-Push-Ups-v1.2.0.apk"
 }
