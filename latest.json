@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "versionCode": 10,
-  "publishedAt": "2026-12-17T01:00:12Z",
-  "notes": "Floating Dock sitzt jetzt bündig ohne leeren Abstand darüber (Edge-to-Edge Inset-Fix) & Persönlicher Rekord zeigt nur noch sauber deine Rekordzahl ohne / 100.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.2.2/100-Push-Ups-v1.2.2.apk"
+  "version": "1.2.3",
+  "versionCode": 11,
+  "publishedAt": "2026-12-17T01:42:31Z",
+  "notes": "Echtes schwebendes Liquid-Glass-Floating-Dock als kompakte Overlay-Pille (Karten gleiten direkt dahinter & vorbei, keine blockierte Rechteck-Leiste mehr).",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.2.3/100-Push-Ups-v1.2.3.apk"
 }
