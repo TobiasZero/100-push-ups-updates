@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "versionCode": 9,
-  "publishedAt": "2026-12-16T23:53:34Z",
-  "notes": "Blue Liquid Glass Design (App & Widget), 4-fach-Erkennung für jede Kopfhaltung inkl. Schatten- & Dunkelraum-Stabilisierung, neuer Statistik-Kalender, New-Record-Feier, Satz-5 Auto-Anpassung, Komplett-Reset & ~42 % kleinere APK.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.2.1/100-Push-Ups-v1.2.1.apk"
+  "version": "1.2.2",
+  "versionCode": 10,
+  "publishedAt": "2026-12-17T01:00:12Z",
+  "notes": "Floating Dock sitzt jetzt bündig ohne leeren Abstand darüber (Edge-to-Edge Inset-Fix) & Persönlicher Rekord zeigt nur noch sauber deine Rekordzahl ohne / 100.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.2.2/100-Push-Ups-v1.2.2.apk"
 }
