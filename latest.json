@@ -1,7 +1,6 @@
 {
-  "version": "1.3.0",
-  "versionCode": 12,
-  "publishedAt": "2026-12-19T22:42:50Z",
-  "notes": "Login mit Benutzername & Passwort oder Google Account, Cloud-Datenbank-Sync (Android & iPhone Web-App) und neuer Freunde-Tab zum Vergleichen von Tagesstand, Streak & Rekord.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.3.0/100-Push-Ups-v1.3.0.apk"
+  "version": "1.4.0",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.4.0/100-Push-Ups-v1.4.0.apk",
+  "notes": "Full English UI across Android & iPhone Web App (widgets, calendar, reminders & cloud friends) + slimmer Personal Record & compact Home layout so FREE WORKOUT always fits without scrolling."
 }
