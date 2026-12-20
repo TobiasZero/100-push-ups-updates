@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.4.0/100-Push-Ups-v1.4.0.apk",
-  "notes": "Full English UI across Android & iPhone Web App (widgets, calendar, reminders & cloud friends) + slimmer Personal Record & compact Home layout so FREE WORKOUT always fits without scrolling."
+  "version": "1.4.1",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.4.1/100-Push-Ups-v1.4.1.apk",
+  "notes": "Balanced full-height Home screen layout: utilizes the entire screen cleanly above the floating dock with zero empty void and zero scrolling."
 }
