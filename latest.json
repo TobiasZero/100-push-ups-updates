@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "versionCode": 16,
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.5.1/100-Push-Ups-v1.5.1.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.5.1/100-Push-Ups-v1.5.1.apk",
-  "notes": "Weekly, Monthly & Daily Friends Leaderboard (Week / Month / Today switcher) across Android & iPhone Web App."
+  "version": "1.5.2",
+  "versionCode": 17,
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.5.2/100-Push-Ups-v1.5.2.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.5.2/100-Push-Ups-v1.5.2.apk",
+  "notes": "Single Monthly Leaderboard (resets on the 1st of every month) ranking total monthly push-ups with Today & Week stats shown inline."
 }
