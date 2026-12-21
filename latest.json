@@ -1,8 +1,8 @@
 {
-  "version": "1.8.2",
-  "versionCode": 22,
-  "publishedAt": "2026-12-21T21:37:54Z",
-  "notes": "True edge-to-edge top 50% camera Split Screen on Android & Web.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.8.2/100-Push-Ups-v1.8.2.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.8.2/100-Push-Ups-v1.8.2.apk"
+  "version": "1.9.0",
+  "versionCode": 23,
+  "publishedAt": "2026-12-21T21:51:08Z",
+  "notes": "Fullscreen live camera with AI skeleton & overlay counter, vertical Wall mode, and manual +/- set confirmation.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.9.0/100-Push-Ups-v1.9.0.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.9.0/100-Push-Ups-v1.9.0.apk"
 }
