@@ -1,8 +1,8 @@
 {
-  "version": "1.8.1",
-  "versionCode": 21,
-  "publishedAt": "2026-12-21T20:25:40Z",
-  "notes": "Manual +/- set confirmation, vertical Wall-only mode, 3 camera layouts (Bubble/Split/Fullscreen) with live preview & desk false-rep fix.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.8.1/100-Push-Ups-v1.8.1.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.8.1/100-Push-Ups-v1.8.1.apk"
+  "version": "1.8.2",
+  "versionCode": 22,
+  "publishedAt": "2026-12-21T21:37:54Z",
+  "notes": "True edge-to-edge top 50% camera Split Screen on Android & Web.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.8.2/100-Push-Ups-v1.8.2.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.8.2/100-Push-Ups-v1.8.2.apk"
 }
