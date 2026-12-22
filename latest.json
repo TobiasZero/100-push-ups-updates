@@ -1,8 +1,8 @@
 {
-  "version": "1.11.0",
-  "versionCode": 30,
-  "publishedAt": "2026-12-22T16:45:37Z",
-  "notes": "New Pro Coach voice (choose Pro Coach or Classic in Settings) and a confirmation before you leave a workout.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.0/100-Push-Ups-v1.11.0.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.0/100-Push-Ups-v1.11.0.apk"
+  "version": "1.11.1",
+  "versionCode": 31,
+  "publishedAt": "2026-12-22T17:14:05Z",
+  "notes": "Choose your avatar in Settings, your streak now needs the full daily goal, and Google sign-in no longer freezes. Classic is the default coach voice.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.1/100-Push-Ups-v1.11.1.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.1/100-Push-Ups-v1.11.1.apk"
 }
