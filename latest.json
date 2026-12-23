@@ -1,8 +1,8 @@
 {
-  "version": "1.11.11",
-  "versionCode": 41,
-  "publishedAt": "2026-12-23T01:48:56Z",
-  "notes": "Coach 2 sounds better: new takes for the motivation lines.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.11/100-Push-Ups-v1.11.11.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.11/100-Push-Ups-v1.11.11.apk"
+  "version": "1.11.12",
+  "versionCode": 42,
+  "publishedAt": "2026-12-23T02:26:09Z",
+  "notes": "Coach 2 is now the standard voice",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.12/100-Push-Ups-v1.11.12.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.12/100-Push-Ups-v1.11.12.apk"
 }
