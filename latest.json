@@ -1,8 +1,8 @@
 {
-  "version": "1.11.9",
-  "versionCode": 39,
-  "publishedAt": "2026-12-23T01:37:10Z",
-  "notes": "New coach voice in Settings: Coach 2. Pro Coach is gone. You can also play every voice clip on its own.",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.9/100-Push-Ups-v1.11.9.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.9/100-Push-Ups-v1.11.9.apk"
+  "version": "1.11.11",
+  "versionCode": 41,
+  "publishedAt": "2026-12-23T01:48:56Z",
+  "notes": "Coach 2 sounds better: new takes for the motivation lines.",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.11/100-Push-Ups-v1.11.11.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.11/100-Push-Ups-v1.11.11.apk"
 }
