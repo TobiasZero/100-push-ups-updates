@@ -1,8 +1,8 @@
 {
-  "version": "1.11.15",
-  "versionCode": 45,
-  "publishedAt": "2026-12-23T14:43:11Z",
-  "notes": "More reliable camera and coach voice on iPhone",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.15/100-Push-Ups-v1.11.15.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.15/100-Push-Ups-v1.11.15.apk"
+  "version": "1.11.16",
+  "versionCode": 46,
+  "publishedAt": "2026-12-23T15:25:07Z",
+  "notes": "IPhone now offers daily reminders on first start",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.16/100-Push-Ups-v1.11.16.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.16/100-Push-Ups-v1.11.16.apk"
 }
