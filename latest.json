@@ -1,8 +1,8 @@
 {
-  "version": "1.11.13",
-  "versionCode": 43,
-  "publishedAt": "2026-12-23T13:33:08Z",
-  "notes": "Coach voice now plays on iPhone in silent mode",
-  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.13/100-Push-Ups-v1.11.13.apk",
-  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.13/100-Push-Ups-v1.11.13.apk"
+  "version": "1.11.14",
+  "versionCode": 44,
+  "publishedAt": "2026-12-23T14:14:54Z",
+  "notes": "Workout now fills the whole screen on iPhone",
+  "androidApkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.14/100-Push-Ups-v1.11.14.apk",
+  "apkUrl": "https://github.com/TobiasZero/100-push-ups-updates/releases/download/v1.11.14/100-Push-Ups-v1.11.14.apk"
 }
